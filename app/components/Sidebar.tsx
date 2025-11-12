@@ -24,6 +24,10 @@ const NAV_ITEMS = [
     href: "/dashboard/user",
   },
   {
+    label: "Chat",
+    href: "/chat",
+  },
+  {
     label: "Remix on Netlify",
     href: "https://docs.netlify.com/frameworks/remix/",
     newTab: true,
